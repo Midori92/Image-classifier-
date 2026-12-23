@@ -1,0 +1,3 @@
+http://franklinpetfood.com/cdn/shop/articles/1000x595_VISUEL-BLOG_les-chats-et-la-chaleur-comment-les-aider-a-rester-au-frais-pendant-les-mois-dete-1_845db383-28cf-409e-ae9c-6dad0a98f843_1024x1024.jpg?v
+
+Cannot download image; Failed to execute 'toDataURL' on 'HTMLCanvasElement': Tainted canvases may not be exported.
