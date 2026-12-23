@@ -1,3 +1,0 @@
-http://franklinpetfood.com/cdn/shop/articles/pourquoi-choisir-un-petit-chien_520x500_b4cff78f-2e15-4246-95b6-af649a314d10_1024x1024.png?v
-
-Cannot download image; Failed to execute 'toDataURL' on 'HTMLCanvasElement': Tainted canvases may not be exported.

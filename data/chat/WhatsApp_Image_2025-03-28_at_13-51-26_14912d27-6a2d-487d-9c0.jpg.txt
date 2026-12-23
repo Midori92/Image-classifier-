@@ -1,3 +1,0 @@
-http://animalux.fr/cdn/shop/articles/WhatsApp_Image_2025-03-28_at_13.51.26_14912d27-6a2d-487d-9c0e-6f4c7952676a.jpg?v
-
-Cannot download image; Failed to execute 'toDataURL' on 'HTMLCanvasElement': Tainted canvases may not be exported.
